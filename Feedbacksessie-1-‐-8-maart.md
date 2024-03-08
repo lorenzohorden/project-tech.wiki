@@ -1,0 +1,5 @@
+Ik heb de afgelopen week gewerkt aan een inlogpagina op mijn persoonlijke server, de inlogpagina is momenteel werkend, maar ik twijfel of ik een aantal netheidjes ben vergeten.
+
+Ik heb onderzoek gedaan naar de .find() methode en de .findOne() methode. Ik heb vergeleken welke van de twee ik wilde gebruiken, omdat je op twee manieren een login kunt maken: of door de gebruikersnaam en het wachtwoord los van elkaar te valideren, of door het tegelijk te doen. Ik heb gekozen om die los van elkaar te valideren, waardoor ik de .findOne() methode niet kon gebruiken. 
+
+Heel lang liep ik tegen het probleem aan dat ik wanneer een gebruikersnaam niet in de database stond dat ik metadata terug kreeg in plaats van niks, hierdoor kon ik geen if statement maken en er was niet echt makkelijk een oplossing voor te vinden online. Uiteindelijk heb ik dit opgelost door de gevonden gebruikers in een array te zetten en te kijken of de array leeg is of niet, op die manier kun je zien of de gebruiker bestaat. Vervolgens check voor elke gebruiker via een .forEach() functie of een gebruiker de juiste combinatie van gebruikersnaam en wachtwoord heeft.
